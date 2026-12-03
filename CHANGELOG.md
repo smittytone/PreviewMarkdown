@@ -1,6 +1,6 @@
 ## Release Notes
 
-- 2.5.1 *Unreleased*
+- 2.5.1 *3 December 2026*
     - Extend line-spacing for Arabic text (experimental).
     - Fix a bug that restyled checkboxes even within code blocks.
 - 2.5.0 *24 October 2026*
